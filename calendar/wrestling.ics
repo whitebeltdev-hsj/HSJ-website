@@ -15,10 +15,10 @@ TZNAME:MST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:hsjj-once-20261129-780-hsj-wrestling-class@highstreetjiujitsu.com
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=America/Phoenix:20261129T130000
-DTEND;TZID=America/Phoenix:20261129T150000
+UID:hsjj-once-20261206-780-hsj-wrestling-class@highstreetjiujitsu.com
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=America/Phoenix:20261206T130000
+DTEND;TZID=America/Phoenix:20261206T150000
 SUMMARY:HSJ Wrestling Class
 CATEGORIES:Wrestling,Adults,All levels
 LOCATION:High Street Jiu Jitsu\, 5310 E High St Ste 102\, Phoenix\, AZ 850

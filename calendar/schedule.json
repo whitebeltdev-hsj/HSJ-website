@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T16:40:28-07:00",
+  "generated": "2026-12-06T08:49:24-07:00",
   "days": {
     "0": [
       {
@@ -14,7 +14,7 @@
     "1": [
       {
         "t": "6:30am",
-        "label": "Jiu Jitsu Morning Class:",
+        "label": "Jiu Jitsu Morning Class: GI",
         "prog": "Adults",
         "cat": "adults",
         "lvl": "All levels",
@@ -22,7 +22,7 @@
       },
       {
         "t": "3:45pm",
-        "label": "Little Rattlers: Gi (Ages 3-5):",
+        "label": "Little Rattlers: Gi (Ages 3-5)",
         "prog": "Ages 3-5",
         "cat": "kids",
         "lvl": "All levels",
@@ -96,7 +96,7 @@
       },
       {
         "t": "6:00pm",
-        "label": "All Levels Jiu Jitsu: No-Gi 10 Round Tuesday's",
+        "label": "All Levels Jiu Jitsu: No-Gi",
         "prog": "Adults",
         "cat": "adults",
         "lvl": "All levels",
@@ -146,7 +146,7 @@
       },
       {
         "t": "6:00pm",
-        "label": "All Levels Jiu Jitsu: Gi (Women Only Side A, Men Only Side B)",
+        "label": "All Levels Jiu Jitsu: Gi",
         "prog": "Adults",
         "cat": "adults",
         "lvl": "All levels",
