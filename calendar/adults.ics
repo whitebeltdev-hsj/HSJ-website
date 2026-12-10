@@ -103,17 +103,6 @@ LOCATION:High Street Jiu Jitsu\, 5310 E High St Ste 102\, Phoenix\, AZ 850
  54
 END:VEVENT
 BEGIN:VEVENT
-UID:hsjj-5-390-jiu-jitsu-morning-class-nogi@highstreetjiujitsu.com
-DTSTAMP:20260109T000000Z
-DTSTART;TZID=America/Phoenix:20260109T063000
-DTEND;TZID=America/Phoenix:20260109T073000
-RRULE:FREQ=WEEKLY;BYDAY=FR
-SUMMARY:Jiu Jitsu Morning Class: NoGi
-CATEGORIES:Jiu Jitsu,Adults,All levels
-LOCATION:High Street Jiu Jitsu\, 5310 E High St Ste 102\, Phoenix\, AZ 850
- 54
-END:VEVENT
-BEGIN:VEVENT
 UID:hsjj-5-720-all-levels-jiu-jitsu-no-gi@highstreetjiujitsu.com
 DTSTAMP:20260109T000000Z
 DTSTART;TZID=America/Phoenix:20260109T120000

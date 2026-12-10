@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T08:49:24-07:00",
+  "generated": "2026-12-09T22:13:54-07:00",
   "days": {
     "0": [
       {
@@ -220,14 +220,6 @@
       }
     ],
     "5": [
-      {
-        "t": "6:30am",
-        "label": "Jiu Jitsu Morning Class: NoGi",
-        "prog": "Adults",
-        "cat": "adults",
-        "lvl": "All levels",
-        "mins": 60
-      },
       {
         "t": "11:00am",
         "label": "Kids Jiu Jitsu: No Gi",
