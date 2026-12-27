@@ -213,13 +213,13 @@ LOCATION:High Street Jiu Jitsu\, 5310 E High St Ste 102\, Phoenix\, AZ 850
  54
 END:VEVENT
 BEGIN:VEVENT
-UID:hsjj-4-720-christmas-eve-open-mat@highstreetjiujitsu.com
+UID:hsjj-4-720-new-year-s-eve-open-mat@highstreetjiujitsu.com
 DTSTAMP:20260108T000000Z
 DTSTART;TZID=America/Phoenix:20260108T120000
 DTEND;TZID=America/Phoenix:20260108T140000
 RRULE:FREQ=WEEKLY;BYDAY=TH
-SUMMARY:Christmas Eve Open Mat
-CATEGORIES:Jiu Jitsu,All welcome,All levels
+SUMMARY:New Year's Eve Open Mat
+CATEGORIES:Jiu Jitsu,All welcome,Beginner
 LOCATION:High Street Jiu Jitsu\, 5310 E High St Ste 102\, Phoenix\, AZ 850
  54
 END:VEVENT
@@ -247,10 +247,10 @@ LOCATION:High Street Jiu Jitsu\, 5310 E High St Ste 102\, Phoenix\, AZ 850
  54
 END:VEVENT
 BEGIN:VEVENT
-UID:hsjj-once-20261220-780-hsj-wrestling-class@highstreetjiujitsu.com
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=America/Phoenix:20261220T130000
-DTEND;TZID=America/Phoenix:20261220T150000
+UID:hsjj-once-20261227-780-hsj-wrestling-class@highstreetjiujitsu.com
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=America/Phoenix:20261227T130000
+DTEND;TZID=America/Phoenix:20261227T150000
 SUMMARY:HSJ Wrestling Class
 CATEGORIES:Wrestling,Adults,All levels
 LOCATION:High Street Jiu Jitsu\, 5310 E High St Ste 102\, Phoenix\, AZ 850
